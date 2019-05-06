@@ -12,3 +12,8 @@ This page was made to store shortcuts to the most important information to get s
 [Description](<put link here>)
 
 [Implementation](<put link here>) 
+
+## Decryption
+[Brute Force](<put link here>)
+
+[Mathmatical approached](<put link here>)
