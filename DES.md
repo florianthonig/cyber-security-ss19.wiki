@@ -2,7 +2,7 @@
 
 DES, which stands for “Data encryption standard”, is an ecnryption algorithm made by the NSA and used by the united states in the late 1970s. It is a block cipher which means that it operates on blocks of data. Comapred to modern algorithms like RSA or AES, DES is not secure anymore. To make it more secure 3 keys can be used instead of 1. This extension is called 3DES.
 
-### The steps
+## The steps
 
 To Programm the DES algorithm we need to perform some steps on the given data and some steps on the given key. First of all, lets take a look at the key.
 
