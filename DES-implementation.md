@@ -1,0 +1,8 @@
+# What is implemented?
+A 64 bit (of which 56 are used) en- and decryption algorithm is implemented and usable.
+
+## How to use it
+The main.cpp file contains an example. Important definitions are: `INPUT`,`OUTPUT` and `KEY`. `INPUT` and `OUTPUT` can be set directly by simply writing the filename of the file you want to use as either in- or output. It is important to remember that this script will only search in its own directory if the directory is not provided in the filename. The key can either be set by passing 8 8-bit characters or by passing 16 4-bit hexadecimal values. To use hexadecimal values uncomment the definition of `USEHEXVALUES` and enter your 16 hexnumbers in the `KEY` field after the `#endif` command. To use 8 characters simply comment `USEHEXVALUES` out and enter your 8 characters in the `KEY` field. Note: If you want to be really fance, you can also define a key in the following format: `KEY = 0bxxxx...` where x is either 0 or 1. This is a binary way of writing your value. Remember to cast your key to a valid format, like hexadecimal for which this script was made.
+
+### What does the example do?
+This example takes a key, an input and an outputfile. The inputfile is read and stored as a string. The key is given by the user and converted to hex (if it is not already in that format). Then the key is checked. A valid key is important for DES to be effective. The key is checked for length and strength. Weak and semi-weak keys will not be allowed in this example. After checking the key, the input is encrypted and stored in a variable and in a separate file. This can be ignored if not needed. Then the variable and the key are passed to the decryption method. The result is also stored in a variable and in a file.
