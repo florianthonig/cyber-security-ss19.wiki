@@ -130,7 +130,7 @@ This sounded like a lot of work and makes one think decryption will be a mess as
 ```
 This is it. There is nothing more to it.
 
-## The result
+## The result (an example)
 
 If we use the input (in hexadecimal)
 ```
