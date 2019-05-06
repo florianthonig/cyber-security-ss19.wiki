@@ -16,4 +16,4 @@ This page was made to store shortcuts to the most important information to get s
 ## Decryption
 [Brute Force](<put link here>)
 
-[Mathmatical approached](<put link here>)
+[Mathmatical approach](<put link here>)
