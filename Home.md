@@ -4,7 +4,7 @@ Welcome to the cyber-security-ss19 wiki!
 This page was made to store shortcuts to the most important information to get started quickly.
 
 ## DES
-[Description](DES)
+[Description](https://github.com/florianthonig/cyber-security-ss19/wiki/DES)
 
 [Implementation](https://github.com/florianthonig/cyber-security-ss19/wiki/DES-implementation)
 
